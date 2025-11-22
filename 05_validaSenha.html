@@ -1,0 +1,24 @@
+<meta charset="UTF-8">
+<script>
+    /*
+    PROBLEMA: VALIDAR SENHA
+    Faça um programa que receba uma senha formada de quatro números inteiros, verifique se a senha está correta e, caso não esteja, solicite novamente a senha. Se a senha entrada for a correta, deverá ser apresentada a mensagem “Senha Correta”, caso contrário, “Senha Incorreta”.
+    */
+
+    //ENTRADA
+
+    const correta = "1234"
+    let a = prompt("Informe uma senha")
+    while (a.length !== 4 || isNaN(a) || a!==correta) {
+        alert("A senha deve ter 4 números inteiros!")
+        a = prompt("Informe uma senha:")
+
+    }
+    alert("Senha correta!")
+
+    //PROCESSAMENTO
+
+
+    //SAÍDA
+
+</script>
